@@ -33,8 +33,8 @@ int main(int argc, char* argv[])
 
     if (argc != 3)  // https://arthurcam.com 3
     {
-        std::cout << "enogh args" << std::endl;
-        exit(EXIT_FAILURE);
+        std::cout << "missing arguments" << std::endl;
+        return EXIT_FAILURE;
     }
     
     uri1 = static_cast<string>(argv[1]);
