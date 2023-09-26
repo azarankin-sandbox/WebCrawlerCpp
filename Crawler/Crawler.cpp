@@ -2,7 +2,6 @@
 // begins and ends there.
 //
 
-#define DEBUG_MODE 1
 
 //#include <iostream>
 
@@ -64,7 +63,7 @@ int main(int argc, char* argv[])
 
 
 
-#if DEBUG_MODE == 1
+#if defined(_DEBUG)
    std::cout << "\n\nDebugging mode\n";
    std::cin.get();  //debug  
 #endif // DEBUG
